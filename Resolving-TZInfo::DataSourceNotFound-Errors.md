@@ -4,7 +4,7 @@ The simplest way to resolve this error is to install the tzinfo-data gem, either
 
 On most Unix-based systems (e.g. Linux), TZInfo is able to use the system zoneinfo directory as a source of data. However, Windows doesn't include such a directory, so the tzinfo-data gem needs to be installed instead. The tzinfo-data gem contains the same zoneinfo data, but is packaged as a set of Ruby modules.
 
-### Using tzinfo-data with Bundler and Ruby on Rails
+### Using tzinfo-data with Bundler or Ruby on Rails
 
 If you are using Ruby on Rails or your project uses Bundler to manage dependencies, you'll need to make sure that the tzinfo-data gem is included in your `Gemfile`.
 
